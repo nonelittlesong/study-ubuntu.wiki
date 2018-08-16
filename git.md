@@ -1,4 +1,4 @@
-### troubleshooting
+## troubleshooting
 #### exception1
 ```
 error: RPC failed; curl 18 transfer closed with outstanding read data remaining
@@ -6,7 +6,7 @@ fatal: The remote end hung up unexpectedly
 fatal: early EOF
 fatal: index-pack failed
 ```
-原因：网太差
+原因：网太差  
 解决方法一：  
 一般clone http容易出现此问题，改用SSH方式，即https：//改为git：//  
 [解决方法二：](https://stackoverflow.com/questions/38618885/error-rpc-failed-curl-transfer-closed-with-outstanding-read-data-remaining)  
