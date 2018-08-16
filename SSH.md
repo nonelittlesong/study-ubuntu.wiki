@@ -10,3 +10,11 @@ $ ps -e | grep ssh
 ```
 $ service ssh start # /etc/init.d/ssh start
 ```
+#### 修改 ssh_config 文件
+```
+$ vim /etc/ssh/ssh_config
+```
+#### 关闭服务
+```
+$ service ssh stop
+```
