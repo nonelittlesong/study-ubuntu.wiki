@@ -7,10 +7,10 @@ fatal: early EOF
 fatal: index-pack failed
 ```
 原因：网太差
-解决方法一：
-一般clone http容易出现此问题，改用SSH方式，即https：//改为git：//
-[解决方法二：](https://stackoverflow.com/questions/38618885/error-rpc-failed-curl-transfer-closed-with-outstanding-read-data-remaining)
-The idea is to do a shallow clone first and then update the repository with its history.
+解决方法一：  
+一般clone http容易出现此问题，改用SSH方式，即https：//改为git：//  
+[解决方法二：](https://stackoverflow.com/questions/38618885/error-rpc-failed-curl-transfer-closed-with-outstanding-read-data-remaining)  
+The idea is to do a shallow clone first and then update the repository with its history.  
 ```
 $ git clone http://github.com/large-repository --depth 1
 $ cd large-repository
