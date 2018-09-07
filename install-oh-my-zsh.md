@@ -25,3 +25,7 @@ $ sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/m
 # 使用wget
 $ sh -c "$(wget https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh -O -)"
 ```
+zsh配置
+-------
+* [powerlevel9k](https://github.com/bhilburn/powerlevel9k)  
+* [nerd fonts](https://github.com/ryanoasis/nerd-fonts)
