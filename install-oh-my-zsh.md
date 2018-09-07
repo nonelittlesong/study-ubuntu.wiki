@@ -1,0 +1,27 @@
+参考
+* https://blog.csdn.net/a464057216/article/details/52070922  
+
+查看当前的shell
+--------------
+```
+$ echo $SHELL
+```
+查看系统中可使用的shell
+---------------------
+```
+$ cat /etc/shells
+```
+安装zsh
+-------
+```
+$ sudo apt-get update
+$ sudo apt-get install zsh -y
+```
+安装oh-my-zsh
+-------------
+```
+# 使用curl
+$ sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+# 使用wget
+$ sh -c "$(wget https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh -O -)"
+```
