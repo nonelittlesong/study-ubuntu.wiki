@@ -2,3 +2,4 @@ Welcome to the study-ubuntu wiki!
 * [ssh](https://github.com/nonelittlesong/study-ubuntu/wiki/SSH)
 * git
 * [安装oh-my-zsh](https://github.com/nonelittlesong/study-ubuntu/wiki/install-oh-my-zsh)
+* [Shell](https://github.com/nonelittlesong/study-ubuntu/wiki/Shell)
