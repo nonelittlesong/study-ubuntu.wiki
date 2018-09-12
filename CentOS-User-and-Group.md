@@ -52,3 +52,8 @@ w username
 who
 last
 ```
+#### 9. 为普通用户设置root权限
+```
+su
+visudo
+```
