@@ -1,13 +1,17 @@
 安装pip
 https://blog.csdn.net/Arvin_zx/article/details/78893079  
 ***
-wget https://bootstrap.pypa.io/get-pip.py --no-check-certificate
+```
+wget https://bootstrap.pypa.io/get-pip.py --no-check-certificate  
 sudo python get-pip.py
-DEPRECATION: The default format will switch to columns in the future. You can use --format=(legacy|columns) (or define a format=(legacy|columns) in your pip.conf under the [list] section) to disable this warning.
-新建pip源配置文件
-$ mkdir ~/.pip
-$ vim ~/.pip/pip.conf
-添加内容
-[list]
-format=columns
+```
+DEPRECATION: The default format will switch to columns in the future. You can use --format=(legacy|columns) (or define a format=(legacy|columns) in your pip.conf under the [list] section) to disable this warning.  
+新建pip源配置文件  
+```
+$ mkdir ~/.pip  
+$ vim ~/.pip/pip.conf  
+```
+添加内容  
+[list]  
+format=columns  
 ***
