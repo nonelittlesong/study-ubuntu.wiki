@@ -1,4 +1,4 @@
-安装pip
+## 一、 安装pip
 https://blog.csdn.net/Arvin_zx/article/details/78893079  
 ***
 ```
@@ -15,3 +15,7 @@ $ vim ~/.pip/pip.conf
 [list]  
 format=columns  
 ***
+## 二、 pip指令
+### 显示pip版本
+`pip show pip`  
+
