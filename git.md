@@ -18,7 +18,7 @@ https://github.com/nonelittlesong/gitignore
 * git checkout -- \<file\>...
 #### 添加远程仓库
 * git remote add \<shortname\> \<url\>
-* git fetch <remote-name>
+* git fetch \<remote-name\>
 
 ## troubleshooting
 #### clone fail
