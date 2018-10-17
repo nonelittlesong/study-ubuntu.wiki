@@ -22,6 +22,7 @@ https://github.com/nonelittlesong/gitignore
 #### 推送到远程仓库
 git push [remote-name] [branch-name]  
 只有当你有所克隆服务器的写入权限，并且之前没有人推送过时，这条命令才能生效。  
+你必须先将他们的工作拉取下来并将其合并进你的工作后才能推送。  
 
 
 ## troubleshooting
