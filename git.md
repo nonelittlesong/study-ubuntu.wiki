@@ -16,7 +16,9 @@ https://github.com/nonelittlesong/gitignore
 * git commit --amend
 * git reset HEAD \<file\>...
 * git checkout -- \<file\>...
-
+#### 添加远程仓库
+* git remote add \<shortname\> \<url\>
+* git fetch pb
 
 ## troubleshooting
 #### clone fail
