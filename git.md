@@ -3,7 +3,9 @@
 
 ## git配置ssh
 https://help.github.com/articles/checking-for-existing-ssh-keys/  
-
+## git操作
+#### .gitignore
+https://github.com/nonelittlesong/gitignore  
 ## troubleshooting
 #### exception1
 ```
