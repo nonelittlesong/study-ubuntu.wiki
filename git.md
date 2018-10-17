@@ -6,8 +6,11 @@ https://help.github.com/articles/checking-for-existing-ssh-keys/
 ## git操作
 #### .gitignore
 https://github.com/nonelittlesong/gitignore  
+#### git status -s
+
+
 ## troubleshooting
-#### exception1
+#### clone fail
 ```
 error: RPC failed; curl 18 transfer closed with outstanding read data remaining
 fatal: The remote end hung up unexpectedly
