@@ -11,6 +11,10 @@ https://github.com/nonelittlesong/gitignore
 * -a: 给 git commit 加上 -a 选项，Git 就会自动把所有已经跟踪过的文件暂存起来一并提交，从而跳过 git add 步骤;
 * -v: 如果想要更详细的对修改了哪些内容的提示，可以用 -v 选项，这会将你所做的改变的 diff 输出放到编辑器中从而使你知道本次提交具体做了哪些修改。
 
+#### git rm --cached
+* --cached: 想让文件保留在磁盘，但是并不想让 Git 继续跟踪。
+
+
 ## troubleshooting
 #### clone fail
 ```
