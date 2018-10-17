@@ -19,6 +19,10 @@ https://github.com/nonelittlesong/gitignore
 #### 添加远程仓库
 * git remote add \<shortname\> \<url\>
 * git fetch \<remote-name\>
+#### 推送到远程仓库
+git push [remote-name] [branch-name]  
+只有当你有所克隆服务器的写入权限，并且之前没有人推送过时，这条命令才能生效。  
+
 
 ## troubleshooting
 #### clone fail
