@@ -31,3 +31,4 @@ zsh配置
 * [nerd fonts](https://github.com/ryanoasis/nerd-fonts)
 
 # [autojump](https://github.com/wting/autojump) 
+https://www.cnblogs.com/westfly/p/3283525.html  
