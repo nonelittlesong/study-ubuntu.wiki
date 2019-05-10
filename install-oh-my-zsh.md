@@ -29,3 +29,5 @@ zsh配置
 -------
 * [powerlevel9k](https://github.com/bhilburn/powerlevel9k)  
 * [nerd fonts](https://github.com/ryanoasis/nerd-fonts)
+
+# [autojump](https://github.com/wting/autojump) 
