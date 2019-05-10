@@ -32,3 +32,4 @@ zsh配置
 
 # [autojump](https://github.com/wting/autojump) 
 https://www.cnblogs.com/westfly/p/3283525.html  
+https://www.jianshu.com/p/15f0ffaa88d7  
