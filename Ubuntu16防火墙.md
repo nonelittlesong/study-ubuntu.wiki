@@ -39,3 +39,8 @@ sudo ufw enable|disable
 ```
 sudo ufw logging on|off
 ```
+
+# 显示所有ufw应用的配置：
+```
+sudo ufw app list
+```
