@@ -4,8 +4,6 @@
 ## git配置ssh
 https://help.github.com/articles/checking-for-existing-ssh-keys/  
 ## git操作
-#### .gitignore
-https://github.com/nonelittlesong/gitignore  
 #### git status -s
 #### git commit -a -v
 * -a: 给 git commit 加上 -a 选项，Git 就会自动把所有已经跟踪过的文件暂存起来一并提交，从而跳过 git add 步骤;
