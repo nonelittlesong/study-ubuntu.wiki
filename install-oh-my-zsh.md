@@ -17,7 +17,7 @@ $ cat /etc/shells
 $ sudo apt-get update
 $ sudo apt-get install zsh -y
 ```
-安装oh-my-zsh
+安装[oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)  
 -------------
 ```
 # 使用curl
