@@ -20,6 +20,9 @@ $ sudo apt-get install zsh -y
 安装[oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)  
 -------------
 ```
+# 手动
+curl -Lo install.sh https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh
+sh install.sh
 # 使用curl
 $ sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 # 使用wget
