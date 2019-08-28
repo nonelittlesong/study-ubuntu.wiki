@@ -24,5 +24,8 @@ $ service ssh stop
 
 # Gitlab & Github
 ```
+# gitlab
 ssh-keygen -o -t rsa -b 4096 -C "email@example.com"
+# github
+ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 ```
