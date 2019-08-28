@@ -21,3 +21,8 @@ $ vim /etc/ssh/ssh_config
 ```
 $ service ssh stop
 ```
+
+# Gitlab & Github
+```
+ssh-keygen -o -t rsa -b 4096 -C "email@example.com"
+```
