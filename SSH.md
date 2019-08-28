@@ -30,4 +30,9 @@ ssh-keygen -p -o -f <keyname>           # 修改 passphrase
 xclip -sel clip < ~/.ssh/id_rsa.pub     # 复制公钥
 # github
 ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+eval "$(ssh-agent -s)"                  # ssh-agent
+ssh-add ~/.ssh/id_rsa
+
+# 测试
+ssh -Tv git@10.205.56.200
 ```
