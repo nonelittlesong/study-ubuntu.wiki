@@ -36,3 +36,20 @@ ssh-add ~/.ssh/id_rsa
 # 测试
 ssh -Tv git@10.205.56.200
 ```
+# ssh-add
+语法：  
+```
+ssh-add [-cDdLlXx] [-t life] [file ...]
+ssh-add -s pkcs11 
+ssh-add -e pkcs11
+```
+options:  
+- `-D` - 删除 ssh-agent 中的所有密钥
+- `-d` - 删除密钥
+- `-e : pkcs11` - 删除 PKCS#11 共享库 pkcs1 提供的钥匙
+- `s : pkcs11` - 添加 PKCS#11 共享库 pkcs1 提供的钥匙
+- `-L` - 显示 ssh-agent 中的公钥
+- `-l` - 显示 ssh-agent 中的密钥
+- `t : life` - 对加载的密钥设置超时时间，超时 ssh-agent 将自动卸载密钥
+- `-X` - 对 ssh-agent 进行解锁
+- `-x` - 对 ssh-agent 进行加锁
