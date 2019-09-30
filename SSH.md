@@ -22,7 +22,7 @@ $ vim /etc/ssh/ssh_config
 $ service ssh stop
 ```
 
-# Gitlab & Github
+## 一、 Gitlab & Github
 ```
 # gitlab
 ssh-keygen -o -t rsa -b 4096 -C "email@example.com"
@@ -36,7 +36,7 @@ ssh-add ~/.ssh/id_rsa
 # 测试
 ssh -Tv git@10.205.56.200
 ```
-# ssh-add
+## 二、 ssh-add
 语法：  
 ```
 ssh-add [-cDdLlXx] [-t life] [file ...]
