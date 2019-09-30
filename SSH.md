@@ -1,3 +1,5 @@
+
+***
 #### 参考：
 * https://jingyan.baidu.com/article/00a07f38a5c05482d128dc5f.html
 
@@ -53,4 +55,10 @@ options:
 - `t : life` - 对加载的密钥设置超时时间，超时 ssh-agent 将自动卸载密钥
 - `-X` - 对 ssh-agent 进行解锁
 - `-x` - 对 ssh-agent 进行加锁
-> sfsf
+
+## 三、 ssh
+options：  
+- `-T` - 禁止虚拟终端。
+- `-v` - 打印信息。
+
+## 四、 
