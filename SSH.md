@@ -72,13 +72,15 @@ options:
 - `-o` - 使用 OPENSSH 格式。  
 
 ## Troubleshooting
-### SSH hangs at 'debug1: SSH2_MSG_KEXINIT sent'
+### [SSH hangs at 'debug1: SSH2_MSG_KEXINIT sent'](https://blog.csdn.net/hrayha/article/details/50721022)
 现象：  
 主机间互通正常且可以判断对方 ssh 端口是开放的，但是用 `ssh user@host -v` 这种方式连接的时候会卡在 `debug1: SSH2_MSG_KEXINIT sent` 这步。  
 
 解决方法：  
 ```sh
 $ su
-# echo 1454 > /sys/class/net/eth0/mtu
+echo 1454 > /sys/class/net/eth0/mtu
 ```
 
+原因：  
+IPV4 报头与 GRE 报头结构不同，导致 GRE 数据包最大内容载荷只有1454，默认 mtu 如果是1500的话，就会有46字节的内容无法处理导致错误。  
