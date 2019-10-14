@@ -23,9 +23,10 @@ $ sudo vim /etc/NetworkManager/NetworkManager.conf
 ```
 修改如下  
 >[main]                                                                                                            
-plugins=ifupdown,keyfile,ofono  
-dns=dnsmasq  
-[ifupdown]  
+>plugins=ifupdown,keyfile,ofono  
+>dns=dnsmasq  
+>
+>[ifupdown]  
 >managed=true  
 
 **重启**  
