@@ -69,4 +69,16 @@ options:
 - `-e` - 将 OPENSSH 转成其他格式，输出到 stdout。和 `-m` 连用指定格式。
 - `-b` - 密钥长度。一般4096。  
 - `-f` - 和 `-t` 连用，指定保存密钥的文件名。和 `-e/-i` 连用，指定输入文件名。  
-- `-o` - 使用 OPENSSH 格式。
+- `-o` - 使用 OPENSSH 格式。  
+
+## Troubleshooting
+### SSH hangs at 'debug1: SSH2_MSG_KEXINIT sent'
+现象：  
+主机间互通正常且可以判断对方 ssh 端口是开放的，但是用 `ssh user@host -v` 这种方式连接的时候会卡在 `debug1: SSH2_MSG_KEXINIT sent` 这步。  
+
+解决方法：  
+```sh
+$ su
+# echo 1454 > /sys/class/net/eth0/mtu
+```
+
