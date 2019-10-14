@@ -79,7 +79,7 @@ options:
 解决方法：  
 ```sh
 $ su
-echo 1454 > /sys/class/net/eth0/mtu
+echo 1454 > /sys/class/net/wlp3s0/mtu
 ```
 
 原因：  
