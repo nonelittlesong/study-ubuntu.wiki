@@ -71,6 +71,10 @@ options:
 - `-f` - 和 `-t` 连用，指定保存密钥的文件名。和 `-e/-i` 连用，指定输入文件名。  
 - `-o` - 使用 OPENSSH 格式。  
 
+```sh
+ssh-keygen -f "/home/song/.ssh/known_hosts" -R 45.76.106.101
+```
+
 ## Troubleshooting
 ### [SSH hangs at 'debug1: SSH2_MSG_KEXINIT sent'](https://blog.csdn.net/hrayha/article/details/50721022)
 现象：  
