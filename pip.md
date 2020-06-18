@@ -19,3 +19,5 @@ format=columns
 ### 显示pip版本
 `pip show pip`  
 
+## pip3
+- [ImportError in system pip wrappers after an upgrade](https://github.com/pypa/pip/issues/5599)  
