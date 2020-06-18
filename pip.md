@@ -21,3 +21,8 @@ format=columns
 
 ## 三、pip3
 - [ImportError in system pip wrappers after an upgrade](https://github.com/pypa/pip/issues/5599)  
+
+**安装制定版本**  
+```sh
+$ pip3 install Django==2.2.13
+```
