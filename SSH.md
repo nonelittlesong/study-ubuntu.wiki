@@ -3,6 +3,11 @@
 #### 参考：
 * https://jingyan.baidu.com/article/00a07f38a5c05482d128dc5f.html
 
+#### 打开远程图形界面
+```
+$ ssh -q -X
+```
+
 #### 安装openssh-server
 ```
 $ sudo apt-get install openssh-server
